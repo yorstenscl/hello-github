@@ -1,2 +1,2 @@
 # hello-github
-My first practice repository for learning git and English.
+I am learning git and practing technical English.
